@@ -3,7 +3,7 @@ name = "SigmaOS-gluebuddy"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS gluebuddy component (Arch Linux inspired)"
+description = "SigmaOS gluebuddy component (SigmaOS inspired)"
 upstream = ["https://github.com/archlinux/gluebuddy"]
 
 [contract]

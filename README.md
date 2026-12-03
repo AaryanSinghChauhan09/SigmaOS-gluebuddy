@@ -1,6 +1,6 @@
 # SigmaOS-gluebuddy
 
-SigmaOS gluebuddy component (Arch Linux inspired)
+SigmaOS gluebuddy component (SigmaOS inspired)
 
 - **Category:** Databases
 - **Engine:** database

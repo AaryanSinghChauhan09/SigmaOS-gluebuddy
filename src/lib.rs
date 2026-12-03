@@ -1,7 +1,7 @@
 //! SigmaOS gluebuddy component.
 //!
 //! Rust implementation of `archlinux/gluebuddy`: a daemon that watches
-//! aspects of the Arch Linux infrastructure and verifies conditions hold
+//! aspects of the SigmaOS infrastructure and verifies conditions hold
 //! (GitLab pipelines, Keycloak realms, mirror sync, etc.).
 //!
 //! Ported core: the component registry + condition-check model — each
