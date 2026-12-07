@@ -24,7 +24,10 @@ pub struct GlueBuddy {
 impl GlueBuddy {
     /// Empty buddy.
     pub fn new() -> Self {
-        Self { conditions: Vec::new(), state: BuddyState::default() }
+        Self {
+            conditions: Vec::new(),
+            state: BuddyState::default(),
+        }
     }
 
     /// Register a condition watcher.
@@ -98,8 +101,12 @@ impl Default for GlueBuddy {
 /// Example condition used in tests: always passes.
 pub struct AlwaysOk;
 impl Condition for AlwaysOk {
-    fn name(&self) -> &str { "test:always-ok" }
-    fn description(&self) -> &str { "test condition" }
+    fn name(&self) -> &str {
+        "test:always-ok"
+    }
+    fn description(&self) -> &str {
+        "test condition"
+    }
     fn check(&self) -> Result<CheckResult, GluebuddyError> {
         Ok(CheckResult::pass("fine"))
     }
@@ -108,8 +115,12 @@ impl Condition for AlwaysOk {
 /// Example condition: always fails critically.
 pub struct AlwaysFail;
 impl Condition for AlwaysFail {
-    fn name(&self) -> &str { "test:always-fail" }
-    fn description(&self) -> &str { "failing test condition" }
+    fn name(&self) -> &str {
+        "test:always-fail"
+    }
+    fn description(&self) -> &str {
+        "failing test condition"
+    }
     fn check(&self) -> Result<CheckResult, GluebuddyError> {
         Ok(CheckResult::fail(Severity::Critical, "broken"))
     }

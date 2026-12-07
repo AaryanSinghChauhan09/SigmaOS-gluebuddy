@@ -25,11 +25,19 @@ pub struct CheckResult {
 impl CheckResult {
     /// Passing result.
     pub fn pass(detail: impl Into<String>) -> Self {
-        Self { ok: true, detail: detail.into(), severity: Severity::Info }
+        Self {
+            ok: true,
+            detail: detail.into(),
+            severity: Severity::Info,
+        }
     }
     /// Failing result with severity.
     pub fn fail(severity: Severity, detail: impl Into<String>) -> Self {
-        Self { ok: false, detail: detail.into(), severity }
+        Self {
+            ok: false,
+            detail: detail.into(),
+            severity,
+        }
     }
 }
 

@@ -2,12 +2,16 @@
 
 use std::sync::Arc;
 
-use gluebuddy::{AlwaysFail, AlwaysOk, Condition, GlueBuddy, Severity, CheckResult};
+use gluebuddy::{AlwaysFail, AlwaysOk, CheckResult, Condition, GlueBuddy, Severity};
 
 struct Failing;
 impl Condition for Failing {
-    fn name(&self) -> &str { "custom:fail" }
-    fn description(&self) -> &str { "custom failing" }
+    fn name(&self) -> &str {
+        "custom:fail"
+    }
+    fn description(&self) -> &str {
+        "custom failing"
+    }
     fn check(&self) -> Result<CheckResult, gluebuddy::GluebuddyError> {
         Ok(CheckResult::fail(Severity::Warning, "warn detail"))
     }
