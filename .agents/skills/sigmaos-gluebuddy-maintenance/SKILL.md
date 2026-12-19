@@ -1,6 +1,6 @@
 ---
 name: sigmaos-gluebuddy-maintenance
-description: Maintain SigmaOS-gluebuddy (system): SigmaOS gluebuddy component (SigmaOS inspired)
+description: "Maintain SigmaOS-gluebuddy (system): SigmaOS gluebuddy component (SigmaOS inspired)"
 ---
 
 # SigmaOS-gluebuddy Maintenance & Parity Skill
