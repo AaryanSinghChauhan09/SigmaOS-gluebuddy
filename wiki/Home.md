@@ -1,6 +1,6 @@
 # SigmaOS-gluebuddy
 
-SigmaOS gluebuddy component (SigmaOS inspired)
+Error types for the gluebuddy component.
 
 ## Overview
 
