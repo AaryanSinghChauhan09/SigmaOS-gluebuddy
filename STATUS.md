@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS gluebuddy component (SigmaOS inspired)
+- **Description:** Rust implementation of `archlinux/gluebuddy`: a daemon that watches
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-gluebuddy` · Version `0.1.0` · Kind `database` · Category `Databases`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
