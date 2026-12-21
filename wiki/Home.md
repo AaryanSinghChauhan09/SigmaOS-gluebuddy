@@ -4,7 +4,7 @@ Error types for the gluebuddy component.
 
 ## Overview
 
-`SigmaOS-gluebuddy` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-gluebuddy` — Rust implementation of `archlinux/gluebuddy`: a daemon that watches. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
