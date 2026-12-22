@@ -4,7 +4,7 @@ SigmaOS gluebuddy component (SigmaOS inspired)
 
 ## Component contract
 
-- **Provides:** condition-registry, watcher-runner, infra-state
+- **Provides:** `condition-registry`, `watcher-runner`, `infra-state`
 - **Maturity:** Implemented
 - **Language:** rust
 
