@@ -1,6 +1,6 @@
 # SigmaOS-gluebuddy
 
-- **Description:** Error types for the gluebuddy component
+- **Description:** Rust implementation of `archlinux/gluebuddy`: a daemon that watches
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 6 source file(s), ~300 non-empty LOC
 - **Tests:** `tests/` present
